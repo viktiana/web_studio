@@ -1,11 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>WebStudio</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+
+    <header class="header">
+        <div class="header-container">
+            <img class="header-logo" src="./img/logo.webp" alt="WebStudio Logo">
+
+            <nav class="header-navbar">
+                <ul class="header-ul">
+                    <li class="header-li"><a class="header-link" href="#">Studio</a></li>
+                    <li class="header-li"><a class="header-link" href="#">Portfolio</a></li>
+                    <li class="header-li"><a class="header-link" href="#">Contacts</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-contact">
+                <p class="header-email">info@devstudio.com</p>
+                <p class="header-number">+38 096 111 11 11</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero" id="hero">
+
+            <div class="hero-div">
+                <h1 class="hero-title">Effective Solutions for Your Business</h1>
+                <button class="hero-btn">Order Service</button>
+            </div>
+
+            <div class="hero-container">
+
+                <div class="hero-card">
+                    <h3 class="hero-h3">ATTENTION TO DETAIL</h3>
+                    <p class="hero-p">Careful consideration, along with the beginning of everyday work, helps shape
+                        our approach.
+                    </p>
+                </div>
+
+                <div class="hero-card">
+                    <h3 class="hero-h3">PUNCTUALITY</h3>
+                    <p class="hero-p">The organization's objectives, especially staff training, play an important
+                        role.</p>
+                </div>
+
+                <div class="hero-card">
+                    <h3 class="hero-h3">PLANNING</h3>
+                    <p class="hero-p">Consultation with a wide range of specialists significantly influences
+                        successful results.
+                    </p>
+                </div>
+
+                <div class="hero-card">
+                    <h3 class="hero-h3">MODERN TECHNOLOGIES</h3>
+                    <p class="hero-p">The importance of these challenges is clear, making the implementation of
+                        planned tasks
+                        essential.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="work">
+            <div class="work-container">
+                <h2 class="work-title">What We Do</h2>
+
+                <div class="work-gallery">
+                    <img class="work-img" src="./img/box1.webp" alt="box1">
+                    <img class="work-img" src="./img/box2.webp" alt="box2">
+                    <img class="work-img" src="./img/box3.webp" alt="box3">
+                </div>
+            </div>
+        </section>
+
+        <section class="team">
+            <div class="team-container">
+
+                <h2 class="team-title">Our Team</h2>
+
+                <div class="team-container">
+
+                    <div class="team-card">
+                        <img class="team-img" src="./img/img1.webp" alt="Igor Demyanenko">
+                        <h3 class="team-title">Igor Demyanenko</h3>
+                        <p class="team-position">Product Designer</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img class="team-img" src="./img/img2.webp" alt="Olga Repina">
+                        <h3 class="team-title">Olga Repina</h3>
+                        <p class="team-position">Frontend Developer</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img class="team-img" src="./img/img3.webp" alt="Mykola Tarasov">
+                        <h3 class="team-title">Mykola Tarasov</h3>
+                        <p class="team-position">Marketing</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img class="team-img" src="./img/img4.webp" alt="Mykhailo Yermakov">
+                        <h3 class="team-title">Mykhailo Yermakov</h3>
+                        <p class="team-position">UI Designer</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <img class="footer-logo" src="./img/logo.webp" alt="WebStudio Logo">
+            <p class="footer-adress">26 Lesi Ukrainky Avenue, Kyiv</p>
+            <p class="footer-email">info@devstudio.com</p>
+            <p class="footer-number">+38 096 111 11 11</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
